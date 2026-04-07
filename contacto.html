@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - FAST FOOD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0D1117;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* 🔥 empuja footer abajo */
+        }
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0D1117 url('https://www.transparenttextures.com/patterns/cubes.png');
+    color: white;
+}
+      .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #000;
+        }
+
+        header h1 {
+            color: #FAD225;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #FAD225;
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px 20px;
+            flex: 1; /* 🔥 ocupa espacio */
+        }
+
+        .social-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .instagram { background: #E1306C; }
+        .facebook { background: #1877F2; }
+        .whatsapp { background: #25D366; }
+
+        .btn i {
+            font-size: 20px;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* IMAGEN GRANDE */
+        .banner {
+            width: 100%;
+            height: 300px;
+            background: url('TU_IMAGEN_AQUI.jpg') no-repeat center/cover;
+            margin-top: 40px;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+         <div class="logo">
+        <img src="img/logo.jpeg" alt="Logo FAST FOOD">
+        <h1>FAST FOOD</h1>
+    </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO -->
+    <section class="container">
+        <h2>Contáctanos</h2>
+        <p>¡Síguenos o mándanos mensaje!</p>
+
+        <div class="social-buttons">
+
+            <a href="https://www.instagram.com/fast_food_014?igsh=MXZibmJoc2RjcGZ0eg==" class="btn instagram">
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
+            </a>
+
+            <a href="https://www.facebook.com/share/1CGSMmK3Pj/" class="btn facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+                Facebook
+            </a>
+
+            <a href="https://wa.me/message/JXJMBIVPLPXNB1" class="btn whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+            </a>
+
+        </div>
+    </section>
+
+    <!-- IMAGEN GRANDE -->
+    <div class="banner"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 FAST FOOD - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FAST FOOD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0D1117;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #000;
+        }
+
+        header h1 {
+            color: #FAD225;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #FAD225;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: url('img/fondo.jpg') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(0,0,0,0.6);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .hero h2 {
+            font-size: 55px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #FAD225;
+            color: black;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+
+        /* MENU */
+        .menu {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #161B22;
+            border-radius: 20px;
+            overflow: hidden;
+            width: 280px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* 🔥 TODAS IGUALES */
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .card p {
+            padding: 0 10px 20px;
+        }
+
+        /* PROMO */
+        .promo {
+            background: #EA4B2D;
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* SOBRE NOSOTROS */
+        .about {
+            padding: 60px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* FOOTER */
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+        }
+        .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+           <div class="logo">
+        <img src="img/logo.jpeg" alt="Logo FAST FOOD">
+        <h1>FAST FOOD</h1>
+    </div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Comida rápida hasta la puerta de tu casa</h2>
+            <p>Disfruta el mejor sabor sin salir de casa</p>
+            <a href="https://wa.me/5215545261713" class="btn" target="_blank">
+    Ordenar ahora
+</a>
+        </div>
+    </section>
+
+    <!-- MENÚ -->
+    <section class="menu">
+        <h2>Nuestro Menú</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="img/burguer.jpeg">
+                <h3>Hamburguesas</h3>
+                <p>Clásicas, BBQ, doble carne y especiales.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/papas.jpeg">
+                <h3>Papas a la francesa</h3>
+                <p>Crujientes con queso, tocino y toppings.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/perro.jpeg">
+                <h3>Hot Dogs</h3>
+                <p>Preparados con ingredientes frescos.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/boneless.jpeg">
+                <h3>Boneless</h3>
+                <p>Jugosos y crujientes con diferentes salsas.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/chocolate.jpeg">
+                <h3>Frappes</h3>
+                <p>Fresa, vainilla, cajeta, oreo, gansito y nuez.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMO -->
+    <section class="promo">
+        <h2>🔥 Promoción del Día 🔥</h2>
+        <p>2 hamburguesas + papas + refresco por solo $99</p>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="about">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            En FAST FOOD nos especializamos en ofrecer comida rápida de alta calidad,
+            preparada al momento con ingredientes frescos y deliciosos.
+        </p>
+
+        <p>
+            Nuestro objetivo es brindarte una experiencia rápida, cómoda y llena de sabor,
+            llevando tus platillos favoritos directamente hasta la puerta de tu casa.
+        </p>
+
+        <p>
+            Contamos con un menú variado que se adapta a todos los gustos, siempre manteniendo
+            la mejor calidad y servicio.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 FAST FOOD - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
